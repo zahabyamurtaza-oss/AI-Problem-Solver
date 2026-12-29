@@ -1,0 +1,11 @@
+Urgency,Importance,Expected,Got,Score,scikit-fuzzy score,Correct
+0,0,Low,Low,1.63,1.67,Yes
+1,2,Low,Low,3.48,3.52,Yes
+5,0,Low,Low,1.63,1.67,Yes
+5,5,Medium,Medium,5.0,5.0,Yes
+2,9,Medium,Medium,5.28,5.27,Yes
+9,2,Medium,Medium,5.28,5.27,Yes
+8,9,High,High,6.52,6.48,Yes
+9,8,High,High,6.52,6.48,Yes
+5,10,High,High,8.37,8.33,Yes
+10,10,High,High,8.37,8.33,Yes

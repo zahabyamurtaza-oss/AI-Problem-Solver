@@ -1,0 +1,66 @@
+{
+    "measurement": "Peak traced Python memory in KiB",
+    "note": "This measures peak Python allocations traced during each function call, not total operating-system or process RAM.",
+    "results": [
+        {
+            "AI module": "Search",
+            "Algorithm": "Breadth-First Search (BFS)",
+            "Peak traced memory (KiB)": 5.297
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "Uniform Cost Search (UCS)",
+            "Peak traced memory (KiB)": 4.484
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "Depth-First Search (DFS)",
+            "Peak traced memory (KiB)": 3.602
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "Depth-Limited Search (DLS)",
+            "Peak traced memory (KiB)": 4.789
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "Iterative Deepening Search (IDS)",
+            "Peak traced memory (KiB)": 19.514
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "Greedy Best-First Search",
+            "Peak traced memory (KiB)": 2.594
+        },
+        {
+            "AI module": "Search",
+            "Algorithm": "A* Search",
+            "Peak traced memory (KiB)": 4.609
+        },
+        {
+            "AI module": "Game Playing",
+            "Algorithm": "Minimax",
+            "Peak traced memory (KiB)": 25.211
+        },
+        {
+            "AI module": "Game Playing",
+            "Algorithm": "Alpha-Beta Pruning",
+            "Peak traced memory (KiB)": 13.587
+        },
+        {
+            "AI module": "Optimization",
+            "Algorithm": "Hill Climbing",
+            "Peak traced memory (KiB)": 25.195
+        },
+        {
+            "AI module": "Optimization",
+            "Algorithm": "Genetic Algorithm",
+            "Peak traced memory (KiB)": 57.895
+        },
+        {
+            "AI module": "Fuzzy Logic",
+            "Algorithm": "Fuzzy Priority Inference",
+            "Peak traced memory (KiB)": 7.938
+        }
+    ]
+}

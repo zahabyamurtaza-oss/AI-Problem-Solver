@@ -1,0 +1,7 @@
+streamlit==1.69.0
+pandas
+numpy
+matplotlib
+networkx
+scipy
+scikit-fuzzy
